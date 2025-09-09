@@ -1,0 +1,10 @@
+C:\Users\laboratorio_BV\source\repos\InventarioSimple\InventarioSimple\obj\Debug\InventarioSimple.csproj.AssemblyReference.cache
+C:\Users\laboratorio_BV\source\repos\InventarioSimple\InventarioSimple\obj\Debug\InventarioSimple.Form1.resources
+C:\Users\laboratorio_BV\source\repos\InventarioSimple\InventarioSimple\obj\Debug\InventarioSimple.Properties.Resources.resources
+C:\Users\laboratorio_BV\source\repos\InventarioSimple\InventarioSimple\obj\Debug\InventarioSimple.csproj.GenerateResource.cache
+C:\Users\laboratorio_BV\source\repos\InventarioSimple\InventarioSimple\obj\Debug\InventarioSimple.csproj.CoreCompileInputs.cache
+C:\Users\laboratorio_BV\source\repos\InventarioSimple\InventarioSimple\bin\Debug\InventarioSimple.exe.config
+C:\Users\laboratorio_BV\source\repos\InventarioSimple\InventarioSimple\bin\Debug\InventarioSimple.exe
+C:\Users\laboratorio_BV\source\repos\InventarioSimple\InventarioSimple\bin\Debug\InventarioSimple.pdb
+C:\Users\laboratorio_BV\source\repos\InventarioSimple\InventarioSimple\obj\Debug\InventarioSimple.exe
+C:\Users\laboratorio_BV\source\repos\InventarioSimple\InventarioSimple\obj\Debug\InventarioSimple.pdb
